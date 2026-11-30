@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+  <include name="manifests/snippets/kernel-6.6.xml" />
   <remote name="hoainamvip" fetch="https://github.com/hoainamvip" />
 
   <!-- Kernel 6.6 -->
