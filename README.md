@@ -1,6 +1,6 @@
 # local_manifests
 
-Local manifest for building **PixelOS** (Android 17) for the **Xiaomi 12S Pro (unicorn, sm8450)** with the **6.6 kernel** from cupid-development.
+Local manifest for building **PixelOS** (Android 17) for the **Xiaomi 12S Pro (unicorn)** with the **6.6 kernel** from cupid-development.
 
 ## What's inside
 
