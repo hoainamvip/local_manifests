@@ -1,16 +1,15 @@
 # local_manifests
 
-Local manifest for building **PixelOS** (Android 17) for the **Xiaomi 12S Pro (unicorn)** with the **6.6 kernel** from cupid-development.
+Local manifest for building **PixelOS** (Android 17) for the **Xiaomi 12S Pro (unicorn)**.
 
 ## What's inside
 
-`unicorn_6.6.xml` syncs:
+`unicorn.xml` syncs:
 
-- **Kernel 6.6:** kernel, devicetrees, modules and build (`cupid-development`, branch `lineage-24.0-6.6`)
-- **Device / vendor:** `sm8450-common` and `unicorn` (`cupid-development`, branch `lineage-24.0-6.6`)
-- **Qualcomm CAF HAL:** display and audio-ar for sm8450 6.6
-- **hardware/xiaomi:** LineageOS, branch `lineage-24.0`
-- **hardware/dolby:** Evolution-X-Devices, branch `cnb-aidl` (AIDL)
+- **Kernel 5.10:** kernel, devicetrees, modules and build (`LineageOS`, branch `lineage-24.0`)
+- **Device / vendor:** `sm8450-common` and `unicorn` (`LineageOS`, `TheMuppets` branch `lineage-24.0`)
+- **Hardware/xiaomi:** (`LineageOS`, branch `lineage-24.0`)
+- **Hardware/dolby:** (`LunarisAOSP`, branch `16`) (HIDL)
 
 ## Usage
 
@@ -25,7 +24,7 @@ repo init -u https://github.com/PixelOS-AOSP/android_manifest -b seventeen --git
 **2. Clone this repo as your local manifests**
 
 ```bash
-git clone -b a17-6.6 https://github.com/hoainamvip/local_manifests .repo/local_manifests
+git clone -b pixelos-a17 https://github.com/hoainamvip/local_manifests .repo/local_manifests
 ```
 
 **3. Sync the source**
@@ -47,7 +46,7 @@ source build/envsetup.sh
 **6. Pick the device**
 
 ```bash
-breakfast unicorn
+breakfast unicorn user
 ```
 
 **7. Build**
@@ -79,6 +78,6 @@ repo sync -c --no-tags --force-sync -j$(nproc --all)
 ## Credits
 
 - [PixelOS-AOSP](https://github.com/PixelOS-AOSP)
-- [cupid-development](https://github.com/cupid-development)
+- [TheMuppets](https://github.com/TheMuppets)
 - [LineageOS](https://github.com/LineageOS)
-- [Evolution-X-Devices](https://github.com/Evolution-X-Devices)
+- [LunarisAOSP](https://github.com/Evolution-X-Devices)
