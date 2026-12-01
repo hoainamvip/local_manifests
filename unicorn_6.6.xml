@@ -31,4 +31,8 @@
 
   <!-- Remove Dolby PixelOS  -->
   <remove-project optional="true" path="packages/apps/DolbyAtmos" />
+
+  <!-- MIUI Camera -->
+  <project name="android_device_xiaomi_miuicamera-unicorn" path="device/xiaomi/miuicamera-unicorn" remote="hoainamvip" revision="lineage-24.0" />
+  <project name="android_vendor_xiaomi_miuicamera-unicorn" path="vendor/xiaomi/miuicamera-unicorn" remote="hoainamvip" revision="lineage-24.0" sync-lfs="true" />
 </manifest>
