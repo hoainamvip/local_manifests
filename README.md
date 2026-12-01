@@ -33,23 +33,19 @@ git clone -b pixelos-a17 https://github.com/hoainamvip/local_manifests .repo/loc
 repo sync -c --no-tags --force-sync -j$(nproc --all)
 ```
 
-**4. Replace lineage_unicorn with custom_unicorn**
-
-The unicorn device tree ships as `lineage_unicorn`. For PixelOS, rename it to `custom_unicorn`.
-
-**5. Set up the build environment**
+**4. Set up the build environment**
 
 ```bash
 source build/envsetup.sh
 ```
 
-**6. Pick the device**
+**5. Pick the device**
 
 ```bash
 breakfast unicorn user
 ```
 
-**7. Build**
+**6. Build**
 
 ```bash
 m pixelos
@@ -71,7 +67,6 @@ repo sync -c --no-tags --force-sync -j$(nproc --all)
 
 ## Notes
 
-- The manifest includes `manifests/snippets/kernel-6.6.xml`, which must exist in your PixelOS manifest.
 - Do not declare the same project paths in another local manifest.
 - Dolby: make sure the device tree inherits `hardware/dolby/dolby.mk` and that `DEVICE_MANIFEST_FILE` and `DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE` only use `+=`.
 
