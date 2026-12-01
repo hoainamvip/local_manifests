@@ -1,6 +1,6 @@
 # local_manifests
 
-Local manifest for building **LunarisAOSP** (Android 16) for the **Xiaomi 12S Pro (unicorn, sm8450)**.
+Local manifest for building **AxionAOSP** (Android 16) for the **Xiaomi 12S Pro (unicorn, sm8450)**.
 
 ## Usage
 
