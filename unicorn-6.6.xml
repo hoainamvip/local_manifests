@@ -1,17 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remove-project name="PixelOS-AOSP/android_packages_apps_DolbyAtmos" path="packages/apps/DolbyAtmos" optional="true" />
-  <remove-project name="PixelOS-AOSP/android_hardware_xiaomi" path="hardware/xiaomi" optional="true" />
-  <project path="kernel/xiaomi/sm8450" name="hoainamvip/android_kernel_xiaomi_sm8450" remote="github" revision="lineage-24.0" />
-  <project path="kernel/xiaomi/sm8450/KernelSU-Next" name="pershoot/KernelSU-Next" remote="github" revision="dev-susfs" />
-  <project path="kernel/xiaomi/sm8450-devicetrees" name="hoainamvip/android_kernel_xiaomi_sm8450-devicetrees" remote="github" revision="lineage-24.0" />
-  <project path="kernel/xiaomi/sm8450-modules" name="LineageOS/android_kernel_xiaomi_sm8450-modules" remote="github" revision="lineage-24.0" />
-  <project path="device/xiaomi/unicorn" name="hoainamvip/android_device_xiaomi_unicorn" remote="github" revision="lineage-24.0" />
-  <project path="device/xiaomi/sm8450-common" name="hoainamvip/android_device_xiaomi_sm8450-common" remote="github" revision="lineage-24.0" />
-  <project path="vendor/xiaomi/unicorn" name="TheMuppets/proprietary_vendor_xiaomi_unicorn" remote="github" revision="lineage-24.0" />
-  <project path="vendor/xiaomi/sm8450-common" name="hoainamvip/proprietary_vendor_xiaomi_sm8450-common" remote="github" revision="lineage-24.0" />
-  <project path="hardware/xiaomi" name="LineageOS/android_hardware_xiaomi" remote="github" revision="lineage-24.0" />
-  <project path="hardware/dolby" name="Ghosuto/hardware_dolby" remote="github" revision="16" />
-  <project path="device/xiaomi/miuicamera-unicorn" name="hoainamvip/Android_device_xiaomi_miuicamera-unicorn" remote="github" revision="lineage-24.0" />
-  <project path="vendor/xiaomi/miuicamera-unicorn" name="hoainamvip/android_vendor_xiaomi_miuicamera-unicorn" remote="github" revision="lineage-24.0" sync-lfs="true" />
+    <remote name="hoainam" fetch="https://github.com/hoainamvip" />
+
+    <!-- Kleaf kernel 6.6 -->
+    <include name="snippets/kernel-6.6.xml" />
+
+    <!-- Loại bỏ repo trùng hoặc xung đột trong manifest gốc -->
+    <remove-project optional="true" path="hardware/xiaomi" />
+    <remove-project optional="true" path="hardware/qcom-caf/sm8450/audio/primary-hal" />
+    <remove-project optional="true" path="hardware/qcom-caf/sm8450/display" />
+    <remove-project optional="true" path="vendor/qcom/opensource/display-core" />
+    <remove-project optional="true" path="vendor/qcom/opensource/dataipa" />
+    <remove-project optional="true" path="packages/apps/DolbyAtmos" />
+
+    <!-- Device & Vendor -->
+    <project path="device/xiaomi/unicorn" name="android_device_xiaomi_unicorn-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
+    <project path="device/xiaomi/sm8450-common" name="android_device_xiaomi_sm8450-common-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
+    <project path="vendor/xiaomi/unicorn" name="proprietary_vendor_xiaomi_unicorn-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
+    <project path="vendor/xiaomi/sm8450-common" name="proprietary_vendor_xiaomi_sm8450-common" remote="hoainam" revision="lineage-24.0-6.6" />
+
+    <!-- Kernel 6.6 (Kleaf) -->
+    <project path="kernel/platform/kernel-6.6/vendor/xiaomi/sm8450-kernel" name="android_kernel_xiaomi_sm8450-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
+    <project path="kernel/platform/kernel-6.6/vendor/xiaomi/sm8450-build" name="android_kernel_xiaomi_sm8450-build-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
+    <project path="kernel/platform/kernel-6.6/vendor/xiaomi/sm8450-devicetrees" name="android_kernel_xiaomi_sm8450-devicetrees-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
+    <project path="kernel/platform/kernel-6.6/vendor/xiaomi/sm8450-modules" name="android_kernel_xiaomi_sm8450-modules-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
+
+    <!-- Hardware Xiaomi -->
+    <project path="hardware/xiaomi" name="android_hardware_xiaomi-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
+
+    <!-- QCOM HAL 6.6 -->
+    <project path="hardware/qcom-caf/sm8450/audio/primary-hal" name="android_hardware_qcom_audio-ar-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
+    <project path="hardware/qcom-caf/sm8450/display" name="android_hardware_qcom_display-6.6" remote="hoainam" revision="lineage-24.0-caf-sm8450-6.6" />
+    <project path="vendor/qcom/opensource/display-core" name="android_vendor_qcom_opensource_display-core-6.6" remote="hoainam" revision="lineage-24.0-caf-sm8450-6.6" />
+    <project path="vendor/qcom/opensource/dataipa" name="android_vendor_qcom_opensource_dataipa-6.6" remote="hoainam" revision="lineage-24.0-caf-sm8450-6.6" />
+
+    <!-- MiuiCamera (A17) -->
+  <project path="device/xiaomi/miuicamera-unicorn" name="android_device_xiaomi_miuicamera-unicorn" remote="hoainam" revision="lineage-24.0" />
+    <project path="vendor/xiaomi/miuicamera-unicorn" name="android_vendor_xiaomi_miuicamera-unicorn" remote="hoainam" revision="lineage-24.0" sync-lfs="true" />
+
+    <!-- Dolby (AIDL) -->
+    <project path="hardware/dolby" name="hardware_dolby-6.6" remote="hoainam" revision="cnb-aidl" />
 </manifest>
