@@ -44,4 +44,7 @@
 
     <!-- Dolby (AIDL) -->
     <project path="hardware/dolby" name="hardware_dolby-6.6" remote="hoainam" revision="cnb-aidl" />
+
+    <!-- KernelSU-Next (SUSFS v2.4.0) -->
+    <project path="kernel/platform/kernel-6.6/vendor/xiaomi/sm8450-kernel/KernelSU-Next" name="KernelSU-Next" remote="hoainam" revision="unicorn-6.6-susfs" />
 </manifest>
