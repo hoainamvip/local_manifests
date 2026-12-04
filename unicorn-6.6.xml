@@ -5,7 +5,7 @@
     <!-- Kleaf kernel 6.6 -->
     <include name="snippets/kernel-6.6.xml" />
 
-    <!-- Loại bỏ repo trùng hoặc xung đột trong manifest gốc -->
+    <!-- Remove repo -->
     <remove-project optional="true" path="hardware/xiaomi" />
     <remove-project optional="true" path="hardware/qcom-caf/sm8450/audio/primary-hal" />
     <remove-project optional="true" path="hardware/qcom-caf/sm8450/display" />
