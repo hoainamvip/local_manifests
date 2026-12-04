@@ -11,6 +11,7 @@
     <remove-project optional="true" path="hardware/qcom-caf/sm8450/display" />
     <remove-project optional="true" path="vendor/qcom/opensource/display-core" />
     <remove-project optional="true" path="vendor/qcom/opensource/dataipa" />
+<remove-project optional="true" path="hardware/dolby" />
     <remove-project optional="true" path="packages/apps/DolbyAtmos" />
 
     <!-- Device & Vendor -->
