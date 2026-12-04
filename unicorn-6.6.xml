@@ -9,6 +9,9 @@
     <remove-project optional="true" path="hardware/xiaomi" />
     <remove-project optional="true" path="hardware/qcom-caf/sm8450/audio/primary-hal" />
     <remove-project optional="true" path="hardware/qcom-caf/sm8450/display" />
+    <remove-project optional="true" path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" />
+    <remove-project optional="true" path="hardware/qcom-caf/sm8450-6.6/display" />
+    <remove-project optional="true" path="hardware/qcom-caf/sm8450-6.6/display/core" />
     <remove-project optional="true" path="vendor/qcom/opensource/display-core" />
     <remove-project optional="true" path="vendor/qcom/opensource/dataipa" />
 <remove-project optional="true" path="hardware/dolby" />
@@ -30,9 +33,9 @@
     <project path="hardware/xiaomi" name="android_hardware_xiaomi-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
 
     <!-- QCOM HAL 6.6 -->
-    <project path="hardware/qcom-caf/sm8450/audio/primary-hal" name="android_hardware_qcom_audio-ar-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
-    <project path="hardware/qcom-caf/sm8450/display" name="android_hardware_qcom_display-6.6" remote="hoainam" revision="lineage-24.0-caf-sm8450-6.6" />
-    <project path="vendor/qcom/opensource/display-core" name="android_vendor_qcom_opensource_display-core-6.6" remote="hoainam" revision="lineage-24.0-caf-sm8450-6.6" />
+    <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="android_hardware_qcom_audio-ar-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
+    <project path="hardware/qcom-caf/sm8450-6.6/display" name="android_hardware_qcom_display-6.6" remote="hoainam" revision="lineage-24.0-caf-sm8450-6.6" />
+    <project path="hardware/qcom-caf/sm8450-6.6/display/core" name="android_vendor_qcom_opensource_display-core-6.6" remote="hoainam" revision="lineage-24.0-caf-sm8450-6.6" />
     <project path="vendor/qcom/opensource/dataipa" name="android_vendor_qcom_opensource_dataipa-6.6" remote="hoainam" revision="lineage-24.0-caf-sm8450-6.6" />
 
     <!-- MiuiCamera (A17) -->
