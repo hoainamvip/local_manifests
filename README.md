@@ -58,4 +58,4 @@ m pixelos
 - [TheMuppets](https://github.com/TheMuppets)
 - [LineageOS](https://github.com/LineageOS)
 - [LunarisAOSP](https://github.com/Lunaris-AOSP)
-- [KernelSU-Next (pershoot)](https://github.com/pershoot/KernelSU-Next)
+- [KernelSU-Next](https://github.com/pershoot/KernelSU-Next)
