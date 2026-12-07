@@ -47,11 +47,6 @@ breakfast unicorn user
 m pixelos
 ```
 
-## Notes
-
-- Do not declare the same project paths in another local manifest.
-- Dolby: make sure the device tree inherits `hardware/dolby/dolby.mk` and that `DEVICE_MANIFEST_FILE` and `DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE` only use `+=`.
-
 ## Credits
 
 - [PixelOS-AOSP](https://github.com/PixelOS-AOSP)
