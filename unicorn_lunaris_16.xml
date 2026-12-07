@@ -3,7 +3,7 @@
   <remove-project path="hardware/dolby" optional="true" />
   <remove-project path="hardware/xiaomi" optional="true" />
 
-  <project path="kernel/xiaomi/sm8450" name="hoainamvip/android_kernel_xiaomi_sm8450" remote="github" revision="lineage-23.2" />
+  <project path="kernel/xiaomi/sm8450" name="hoainamvip/android_kernel_xiaomi_sm8450" remote="github" revision="lineage-23.2-ksun-susfs" />
   <project path="kernel/xiaomi/sm8450/KernelSU-Next" name="hoainamvip/KernelSU-Next" remote="github" revision="unicorn-5.10-susfs" />
   <project path="kernel/xiaomi/sm8450-devicetrees" name="hoainamvip/android_kernel_xiaomi_sm8450-devicetrees" remote="github" revision="lineage-23.2" />
   <project path="kernel/xiaomi/sm8450-modules" name="hoainamvip/android_kernel_xiaomi_sm8450-modules" remote="github" revision="lineage-23.2" />
