@@ -1,78 +1,24 @@
 # local_manifests
 
-Local manifest for building **PixelOS** (Android 17) for the **Xiaomi 12S Pro (unicorn)**.
+Local manifest for building **PixelOS** (Android 17) for the **Xiaomi 12S Pro (`unicorn`)** with Kernel 5.10, KernelSU-Next + SuSFS, Dolby Atmos, and MIUI Camera.
 
 ## What's inside
 
-`unicorn.xml` syncs:
+`unicorn.xml` syncs all repositories from personal forks (`hoainamvip`):
 
-- **Kernel 5.10:** kernel, devicetrees, modules and build (`LineageOS`, branch `lineage-24.0`)
-- **Device / vendor:** `sm8450-common` and `unicorn` (`LineageOS`, `TheMuppets` branch `lineage-24.0`)
-- **Hardware/xiaomi:** (`LineageOS`, branch `lineage-24.0`)
-- **Hardware/dolby:** (`LunarisAOSP`, branch `16`) (HIDL)
+- **Kernel 5.10:** `sm8450`, `sm8450-devicetrees`, `sm8450-modules` (branch `lineage-24.0`)
+- **KernelSU-Next + SuSFS:** `KernelSU-Next` (branch `unicorn-5.10-susfs`)
+- **Device & Vendor:** `unicorn` and `sm8450-common` (branch `lineage-24.0`)
+- **Hardware:** `hardware/xiaomi` and `hardware/dolby` (branch `lineage-24.0`)
+- **MIUI Camera:** `device` and `vendor` for `unicorn` (branch `lineage-24.0`, uses Git LFS)
 
 ## Usage
 
-Run everything from the root of your PixelOS source, synced from the [PixelOS manifest](https://github.com/PixelOS-AOSP/android_manifest) (branch `seventeen`).
-
-**1. Init the PixelOS source (skip if already done)**
+Run everything from the root of your PixelOS source directory:
 
 ```bash
-repo init -u https://github.com/PixelOS-AOSP/android_manifest -b seventeen --git-lfs
-```
+# Clone local_manifests
+git clone -b pixelos-a17 [https://github.com/hoainamvip/local_manifests.git](https://github.com/hoainamvip/local_manifests.git) .repo/local_manifests
 
-**2. Clone this repo as your local manifests**
-
-```bash
-git clone -b pixelos-a17 https://github.com/hoainamvip/local_manifests .repo/local_manifests
-```
-
-**3. Sync the source**
-
-```bash
-repo sync -c --no-tags --force-sync -j$(nproc --all)
-```
-
-**4. Set up the build environment**
-
-```bash
-source build/envsetup.sh
-```
-
-**5. Pick the device**
-
-```bash
-breakfast unicorn user
-```
-
-**6. Build**
-
-```bash
-m pixelos
-```
-
-## Updating
-
-**1. Pull the latest manifest**
-
-```bash
-git -C .repo/local_manifests pull
-```
-
-**2. Sync again**
-
-```bash
-repo sync -c --no-tags --force-sync -j$(nproc --all)
-```
-
-## Notes
-
-- Do not declare the same project paths in another local manifest.
-- Dolby: make sure the device tree inherits `hardware/dolby/dolby.mk` and that `DEVICE_MANIFEST_FILE` and `DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE` only use `+=`.
-
-## Credits
-
-- [PixelOS-AOSP](https://github.com/PixelOS-AOSP)
-- [TheMuppets](https://github.com/TheMuppets)
-- [LineageOS](https://github.com/LineageOS)
-- [LunarisAOSP](https://github.com/Lunaris-AOSP)
+# Sync source
+repo sync -c --force-sync --optimized-fetch --no-tags --no-clone-bundle --prune -j$(nproc --all)
