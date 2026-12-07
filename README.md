@@ -7,10 +7,10 @@ Local manifest for building **PixelOS** (Android 17) for the **Xiaomi 12S Pro (u
 `unicorn.xml` syncs:
 
 - **Kernel 5.10:** kernel, devicetrees and modules (`hoainamvip`, branch `lineage-24.0`)
-- **KernelSU-Next + SuSFS:** (`hoainamvip`, branch `unicorn-5.10-susfs`)
+- **KernelSU-Next + SuSFS:** based on `pershoot` (`hoainamvip`, branch `unicorn-5.10-susfs`)
 - **Device / vendor:** `sm8450-common` and `unicorn` (`hoainamvip`, branch `lineage-24.0`)
 - **Hardware/xiaomi:** (`hoainamvip`, branch `lineage-24.0`)
-- **Hardware/dolby:** (`hoainamvip`, branch `lineage-24.0`)
+- **Hardware/dolby:** LunarisDolby from `LunarisAOSP` (`hoainamvip`, branch `lineage-24.0`)
 - **MiuiCamera:** device and vendor (`hoainamvip`, branch `lineage-24.0`, Git LFS)
 
 ## Usage
