@@ -4,7 +4,7 @@ Local manifest for building **PixelOS** (Android 17) for the **Xiaomi 12S Pro (u
 
 ## What's inside
 
-`unicorn.xml` syncs:
+`unicorn_pixelos_17.xml` syncs:
 
 - **Kernel 5.10:** kernel, devicetrees and modules (`hoainamvip`, branch `lineage-24.0`)
 - **KernelSU-Next + SuSFS:** based on `pershoot` (`hoainamvip`, branch `unicorn-5.10-susfs`)
