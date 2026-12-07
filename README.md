@@ -11,7 +11,7 @@ Local manifest for building **PixelOS** (Android 17) for the **Xiaomi 12S Pro (u
 - **Device / vendor:** `sm8450-common` and `unicorn` (`hoainamvip`, branch `lineage-24.0`)
 - **Hardware/xiaomi:** (`hoainamvip`, branch `lineage-24.0`)
 - **Hardware/dolby:** LunarisDolby from `LunarisAOSP` (`hoainamvip`, branch `lineage-24.0`)
-- **MiuiCamera:** device and vendor (`hoainamvip`, branch `lineage-24.0`, Git LFS)
+- **MiuiCamera:** device and vendor (`hoainamvip`, branch `lineage-24.0`)
 
 ## Usage
 
