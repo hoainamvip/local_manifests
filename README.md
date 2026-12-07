@@ -18,12 +18,12 @@ Run everything from the root of your PixelOS source, synced from the [PixelOS ma
 
 **1. Init the PixelOS source (skip if already done)**
 ```bash
-repo init -u [https://github.com/PixelOS-AOSP/android_manifest](https://github.com/PixelOS-AOSP/android_manifest) -b seventeen --git-lfs
+repo init -u https://github.com/PixelOS-AOSP/android_manifest -b seventeen --git-lfs
 ```
 
 **2. Clone this repo as your local manifests**
 ```bash
-git clone -b pixelos-17 [https://github.com/hoainamvip/local_manifests](https://github.com/hoainamvip/local_manifests) .repo/local_manifests
+git clone -b pixelos-17 https://github.com/hoainamvip/local_manifests .repo/local_manifests
 ```
 
 **3. Sync the source**
