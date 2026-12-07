@@ -4,7 +4,7 @@ Local manifest for building **AxionOS** (Android 16) for the **Xiaomi 12S Pro (u
 
 ## What's inside
 
-`unicorn.xml` syncs:
+`unicorn_axion_16.xml` syncs:
 
 - **Kernel 5.10:** kernel, devicetrees and modules (`hoainamvip`, branch `lineage-23.2`)
 - **Device / vendor:** `sm8450-common` and `unicorn` (`hoainamvip`, branch `lineage-23.2`)
