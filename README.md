@@ -6,12 +6,12 @@ Local manifest for building **AxionOS** (Android 16) for the **Xiaomi 12S Pro (u
 
 `unicorn_axion_16.xml` syncs:
 
-- **Kernel 5.10:** kernel, devicetrees and modules (`hoainamvip`, branch `lineage-23.2`)
+- **Kernel 5.10:** kernel (`lineage-23.2-ksun-susfs`); devicetrees and modules (`lineage-23.2`) (`hoainamvip`)
 - **KernelSU-Next + SuSFS:** based on `pershoot` (`hoainamvip`, branch `unicorn-5.10-susfs`)
-- **Device / vendor:** `sm8450-common` and `unicorn` (`hoainamvip`, branch `lineage-23.2`)
+- **Device / vendor:** `device/xiaomi/unicorn` (`axion-16`); `sm8450-common` and `vendor/xiaomi/unicorn` (`lineage-23.2`) (`hoainamvip`)
 - **Hardware/xiaomi:** (`hoainamvip`, branch `lineage-23.2`)
 - **Hardware/dolby:** LunarisDolby from `LunarisAOSP` (`hoainamvip`, branch `lineage-23.2`)
-- **MiuiCamera:** device and vendor (`hoainamvip`, branch `lineage-23.2`)
+- **MiuiCamera:** vendor only (`hoainamvip`, branch `lineage-23.2`, Git LFS)
 
 ## Usage
 
@@ -19,12 +19,12 @@ Run everything from the root of your AxionOS source, synced from the [AxionAOSP 
 
 **1. Init the AxionOS source (skip if already done)**
 ```bash
-repo init -u [https://github.com/AxionAOSP/android.git](https://github.com/AxionAOSP/android.git) -b lineage-23.2 --git-lfs
+repo init -u https://github.com/AxionAOSP/android.git -b lineage-23.2 --git-lfs
 ```
 
 **2. Clone this repo as your local manifests**
 ```bash
-git clone -b axion-16 [https://github.com/hoainamvip/local_manifests](https://github.com/hoainamvip/local_manifests) .repo/local_manifests
+git clone -b axion-16-ksun-susfs https://github.com/hoainamvip/local_manifests .repo/local_manifests
 ```
 
 **3. Sync the source**
