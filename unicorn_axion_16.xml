@@ -1,40 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="lm-los" fetch="https://github.com/LineageOS" />
-  <remote name="lm-hoainamvip" fetch="https://github.com/hoainamvip" />
-  <remote name="lm-themuppets" fetch="https://github.com/TheMuppets" />
-  <remote name="lm-ghosuto" fetch="https://github.com/Ghosuto" />
-  <remote name="lm-pershoot" fetch="https://github.com/pershoot" />
+  <remove-project path="hardware/dolby" optional="true" />
+  <remove-project path="hardware/xiaomi" optional="true" />
 
-  <!-- Kernel 5.10 + KernelSU-Next (pershoot dev-susfs) -->
-  <remove-project optional="true" path="kernel/xiaomi/sm8450" />
-  <project name="android_kernel_xiaomi_sm8450" path="kernel/xiaomi/sm8450" remote="lm-hoainamvip" revision="lineage-23.2" />
-  <project name="KernelSU-Next" path="kernel/xiaomi/sm8450/KernelSU-Next" remote="lm-pershoot" revision="dev-susfs" />
-  <remove-project optional="true" path="kernel/xiaomi/sm8450-devicetrees" />
-  <project name="android_kernel_xiaomi_sm8450-devicetrees" path="kernel/xiaomi/sm8450-devicetrees" remote="lm-los" revision="lineage-23.2" />
-  <remove-project optional="true" path="kernel/xiaomi/sm8450-modules" />
-  <project name="android_kernel_xiaomi_sm8450-modules" path="kernel/xiaomi/sm8450-modules" remote="lm-los" revision="lineage-23.2" />
+  <project path="kernel/xiaomi/sm8450" name="hoainamvip/android_kernel_xiaomi_sm8450" remote="github" revision="lineage-23.2" />
+  <project path="kernel/xiaomi/sm8450/KernelSU-Next" name="hoainamvip/KernelSU-Next" remote="github" revision="unicorn-5.10-susfs" />
+  <project path="kernel/xiaomi/sm8450-devicetrees" name="hoainamvip/android_kernel_xiaomi_sm8450-devicetrees" remote="github" revision="lineage-23.2" />
+  <project path="kernel/xiaomi/sm8450-modules" name="hoainamvip/android_kernel_xiaomi_sm8450-modules" remote="github" revision="lineage-23.2" />
 
-  <!-- Device Trees -->
-  <remove-project optional="true" path="device/xiaomi/sm8450-common" />
-  <project name="android_device_xiaomi_sm8450-common" path="device/xiaomi/sm8450-common" remote="lm-hoainamvip" revision="lineage-23.2" />
-  <remove-project optional="true" path="device/xiaomi/unicorn" />
-  <project name="android_device_xiaomi_unicorn" path="device/xiaomi/unicorn" remote="lm-hoainamvip" revision="axion-16" />
+  <project path="device/xiaomi/unicorn" name="hoainamvip/android_device_xiaomi_unicorn" remote="github" revision="axion-16" />
+  <project path="device/xiaomi/sm8450-common" name="hoainamvip/android_device_xiaomi_sm8450-common" remote="github" revision="lineage-23.2" />
+  <project path="vendor/xiaomi/unicorn" name="hoainamvip/proprietary_vendor_xiaomi_unicorn" remote="github" revision="lineage-23.2" />
+  <project path="vendor/xiaomi/sm8450-common" name="hoainamvip/proprietary_vendor_xiaomi_sm8450-common" remote="github" revision="lineage-23.2" />
 
-  <!-- Vendor Blobs -->
-  <remove-project optional="true" path="vendor/xiaomi/sm8450-common" />
-  <project name="proprietary_vendor_xiaomi_sm8450-common" path="vendor/xiaomi/sm8450-common" remote="lm-hoainamvip" revision="lineage-23.2" />
-  <remove-project optional="true" path="vendor/xiaomi/unicorn" />
-  <project name="proprietary_vendor_xiaomi_unicorn" path="vendor/xiaomi/unicorn" remote="lm-themuppets" revision="lineage-23.2" />
+  <project path="hardware/xiaomi" name="hoainamvip/android_hardware_xiaomi" remote="github" revision="lineage-23.2" />
+  <project path="hardware/dolby" name="hoainamvip/hardware_dolby" remote="github" revision="lineage-23.2" />
 
-  <!-- Hardware & Dolby -->
-  <remove-project optional="true" path="hardware/xiaomi" />
-  <project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="lm-los" revision="lineage-23.2" />
-
-  <remove-project optional="true" path="hardware/dolby" />
-  <project name="hardware_dolby" path="hardware/dolby" remote="lm-ghosuto" revision="16" />
-
- <!-- Leica Camera -->
-  <remove-project optional="true" path="vendor/xiaomi/miuicamera-unicorn" />
-  <project name="android_vendor_xiaomi_miuicamera-unicorn" path="vendor/xiaomi/miuicamera-unicorn" remote="lm-hoainamvip" revision="lineage-23.2" sync-lfs="true" />
+  <project path="vendor/xiaomi/miuicamera-unicorn" name="hoainamvip/android_vendor_xiaomi_miuicamera-unicorn" remote="github" revision="lineage-23.2" sync-lfs="true" />
 </manifest>
