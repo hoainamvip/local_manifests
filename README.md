@@ -4,7 +4,7 @@ Local manifest for building **Lunaris AOSP** (Android 16) for the **Xiaomi 12S P
 
 ## What's inside
 
-`unicorn.xml` syncs:
+`unicorn_lunaris_16.xml` syncs:
 
 - **Kernel 5.10:** kernel, devicetrees and modules (`hoainamvip`, branch `lineage-23.2`)
 - **KernelSU-Next + SuSFS:** based on `pershoot` (`hoainamvip`, branch `unicorn-5.10-susfs`)
