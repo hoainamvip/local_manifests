@@ -47,18 +47,6 @@ breakfast unicorn user
 m pixelos
 ```
 
-## Updating
-
-**1. Pull the latest manifest**
-```bash
-git -C .repo/local_manifests pull
-```
-
-**2. Sync again**
-```bash
-repo sync -c --no-tags --force-sync -j$(nproc --all)
-```
-
 ## Notes
 
 - Do not declare the same project paths in another local manifest.
@@ -70,3 +58,4 @@ repo sync -c --no-tags --force-sync -j$(nproc --all)
 - [TheMuppets](https://github.com/TheMuppets)
 - [LineageOS](https://github.com/LineageOS)
 - [LunarisAOSP](https://github.com/Lunaris-AOSP)
+- [KernelSU-Next (pershoot)](https://github.com/pershoot/KernelSU-Next)
