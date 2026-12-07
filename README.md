@@ -37,17 +37,13 @@ repo sync -c --no-tags --force-sync -j$(nproc --all)
 source build/envsetup.sh
 ```
 
-**5. Generate private keys (run once)**
-```bash
-gk -s
-```
 
-**6. Pick the device**
+**5. Pick the device**
 ```bash
 axion unicorn user gms
 ```
 
-**7. Build**
+**6. Build**
 ```bash
 ax -br -j$(nproc --all)
 ```
