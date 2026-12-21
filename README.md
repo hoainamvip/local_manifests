@@ -39,7 +39,7 @@ source build/envsetup.sh
 
 **5. Pick the device**
 ```bash
-axion unicorn user gms
+axion unicorn user full
 ```
 
 **6. Build**
