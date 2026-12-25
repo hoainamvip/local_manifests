@@ -5,7 +5,6 @@
 
   <!-- Remotes -->
   <remote name="hoainam" fetch="https://github.com/hoainamvip" />
-  <remote name="cupid" fetch="https://github.com/cupid-development" />
 
   <!-- 2. Gỡ các repo mặc định tránh trùng đường dẫn -->
   <remove-project optional="true" path="device/xiaomi/unicorn" />
