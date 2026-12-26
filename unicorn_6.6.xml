@@ -40,7 +40,7 @@
   <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display-6.6" remote="hoainam" revision="lineage-24.0-caf-sm8450-6.6" />
 
   <!-- 6. Lunaris Dolby Atmos AIDL (nhánh cnb-aidl) -->
-  <project path="hardware/dolby" name="hardware_dolby-6.6" remote="hoainam" revision="cnb-aidl" />
+  <project path="hardware/dolby" name="hardware_dolby-6.6" remote="hoainam" revision="cnb-q2" />
 
   <!-- 7. Leica MiuiCamera (nhánh lineage-24.0 + tự kéo LFS) -->
   <project path="device/xiaomi/miuicamera-unicorn" name="android_device_xiaomi_miuicamera-unicorn" remote="hoainam" revision="lineage-24.0" />
