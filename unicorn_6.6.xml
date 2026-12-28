@@ -43,7 +43,7 @@
   <project path="hardware/dolby" name="hardware_dolby-6.6" remote="hoainam" revision="cnb-q2" />
 
 <project name="pershoot/KernelSU-Next"
-         path="kernel/xiaomi/sm8450/KernelSU-Next"
+         path="kernel/platform/kernel-6.6/vendor/xiaomi/sm8450-kernel/KernelSU-Next"
          remote="github"
          revision="dev-susfs" />
 
