@@ -42,6 +42,11 @@
   <!-- 6. Lunaris Dolby Atmos AIDL (nhánh cnb-aidl) -->
   <project path="hardware/dolby" name="hardware_dolby-6.6" remote="hoainam" revision="cnb-q2" />
 
+<project name="pershoot/KernelSU-Next"
+         path="kernel/xiaomi/sm8450/KernelSU-Next"
+         remote="github"
+         revision="dev-susfs" />
+
   <!-- 7. Leica MiuiCamera (nhánh lineage-24.0 + tự kéo LFS) -->
   <project path="device/xiaomi/miuicamera-unicorn" name="android_device_xiaomi_miuicamera-unicorn" remote="hoainam" revision="lineage-24.0" />
   <project path="vendor/xiaomi/miuicamera-unicorn" name="android_vendor_xiaomi_miuicamera-unicorn" remote="hoainam" revision="lineage-24.0" sync-lfs="true" />
