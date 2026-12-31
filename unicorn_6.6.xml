@@ -48,6 +48,6 @@
          revision="dev-susfs" />
 
   <!-- 7. Leica MiuiCamera (nhánh lineage-24.0 + tự kéo LFS) -->
-  <project path="device/xiaomi/miuicamera-unicorn" name="android_device_xiaomi_miuicamera-unicorn" remote="hoainam" revision="lineage-24.0" />
-  <project path="vendor/xiaomi/miuicamera-unicorn" name="android_vendor_xiaomi_miuicamera-unicorn" remote="hoainam" revision="lineage-24.0" sync-lfs="true" />
+  <project path="device/xiaomi/miuicamera-unicorn" name="android_device_xiaomi_miuicamera-unicorn" remote="hoainam" revision="lineage-24.0-6.6" />
+  <project path="vendor/xiaomi/miuicamera-unicorn" name="android_vendor_xiaomi_miuicamera-unicorn" remote="hoainam" revision="lineage-24.0-6.6" sync-lfs="true" />
 </manifest>
