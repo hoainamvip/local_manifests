@@ -17,6 +17,7 @@
   <remove-project optional="true" path="hardware/qcom-caf/sm8450-6.6/audio/pal" />
   <remove-project optional="true" path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" />
   <remove-project optional="true" path="hardware/qcom-caf/sm8450-6.6/display/hal" />
+  <remove-project optional="true" path="vendor/qcom/opensource/power" />
 
   <!-- 3. Kernel 6.6 Stack -->
   <project path="kernel/platform/kernel-6.6/vendor/xiaomi/sm8450-kernel" name="android_kernel_xiaomi_sm8450-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
@@ -38,6 +39,7 @@
   <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="vendor_qcom_opensource_arpal-lx" remote="hoainam" revision="cnb-q2-caf-sm8450-6.6" />
   <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="android_hardware_qcom_audio-ar-6.6" remote="hoainam" revision="lineage-24.0-6.6" />
   <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display-6.6" remote="hoainam" revision="lineage-24.0-caf-sm8450-6.6" />
+  <project path="vendor/qcom/opensource/power" name="tgiraud2007/android_vendor_qcom_opensource_power" remote="github" revision="seventeen-qpr2" />
 
   <!-- 6. Lunaris Dolby Atmos AIDL (nhánh cnb-aidl) -->
   <project path="hardware/dolby" name="hardware_dolby-6.6" remote="hoainam" revision="cnb-q2" />
