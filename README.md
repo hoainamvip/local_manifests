@@ -10,7 +10,7 @@ Local manifest for building **PixelOS** (Android 17 QPR2, Kernel 6.6) for the **
 - **Device / vendor:** `sm8450-common` and `unicorn` (`hoainamvip`, branch `lineage-24.0-6.6`)
 - **Hardware/xiaomi:** (`hoainamvip`, branch `lineage-24.0`)
 - **QCOM CAF 6.6 HALs:** `audio/pal` (`cnb-q2-caf-sm8450-6.6`), `audio/primary-hal` (`lineage-24.0-6.6`), and `display/hal` (`lineage-24.0-caf-sm8450-6.6`) (`hoainamvip`)
-- **Hardware/dolby:** AIDL Dolby Atmos with stock `unicorn` tuning (`hoainamvip`, branch `cnb-q2`)
+- **Hardware/dolby:** AIDL Dolby Atmos with stock `unicorn` tuning (`hoainamvip`, branch `aidl-qpr2`)
 - **MiuiCamera:** device and vendor with Git LFS (`hoainamvip`, branch `lineage-24.0`)
 
 ## Usage
