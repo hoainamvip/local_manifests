@@ -19,12 +19,12 @@ Run everything from the root of your Evolution X source, synced from the [Evolut
 
 **1. Init the Evolution X source (skip if already done)**
 ```bash
-repo init -u [https://github.com/Evolution-X/manifest.git](https://github.com/Evolution-X/manifest.git) -b cnb-q2 --git-lfs
+repo init -u https://github.com/Evolution-X/manifest.git -b cnb-q2 --git-lfs
 ```
 
 **2. Clone this repo as your local manifests**
 ```bash
-git clone -b unicorn-6.6-evox [https://github.com/hoainamvip/local_manifests.git](https://github.com/hoainamvip/local_manifests.git) .repo/local_manifests
+git clone -b unicorn-6.6-evox https://github.com/hoainamvip/local_manifests.git .repo/local_manifests
 ```
 
 **3. Sync the source**
