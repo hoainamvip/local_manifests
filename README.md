@@ -35,8 +35,6 @@ repo sync -c --no-tags --no-clone-bundle --force-sync -j$(nproc --all)
 
 **5. Set up the build environment and pick the device**
 ```bash
-export USE_CCACHE=1
-export CCACHE_EXEC=/usr/bin/ccache
 source build/envsetup.sh
 breakfast unicorn user
 ```
