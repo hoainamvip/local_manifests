@@ -7,7 +7,6 @@ Local manifest for building **PixelOS** (Android 17 QPR2, Kernel 6.6) for the **
 `unicorn_6.6.xml` syncs:
 
 - **Kernel 6.6:** kernel (with built-in TIPC & SUSFS v2.4.0), devicetrees, modules, and build (`hoainamvip`, branch `lineage-24.0-6.6`)
-- **KernelSU-Next:** integrated in kernel tree (branch `dev-susfs`)
 - **Device / vendor:** `sm8450-common` and `unicorn` (`hoainamvip`, branch `lineage-24.0-6.6`)
 - **Hardware/xiaomi:** (`hoainamvip`, branch `lineage-24.0`)
 - **QCOM CAF 6.6 HALs:** `audio/pal` (`cnb-q2-caf-sm8450-6.6`), `audio/primary-hal` (`lineage-24.0-6.6`), and `display/hal` (`lineage-24.0-caf-sm8450-6.6`) (`hoainamvip`)
@@ -32,17 +31,6 @@ git clone -b unicorn-6.6 https://github.com/hoainamvip/local_manifests.git .repo
 **3. Sync the source**
 ```bash
 repo sync -c --no-tags --no-clone-bundle --force-sync -j$(nproc --all)
-```
-
-**4. Update KernelSU-Next version fallback (required for Kleaf sandbox)**
-```bash
-KSU_DIR="kernel/platform/kernel-6.6/vendor/xiaomi/sm8450-kernel/KernelSU-Next"
-REMOTE=$(git -C "$KSU_DIR" remote | head -n 1)
-git -C "$KSU_DIR" fetch --unshallow --tags "$REMOTE" dev-susfs 2>/dev/null || \
-  git -C "$KSU_DIR" fetch --tags "$REMOTE" dev-susfs
-KSU_VER=$((30000 + $(git -C "$KSU_DIR" rev-list --count HEAD)))
-KSU_TAG=$(git -C "$KSU_DIR" describe --tags --abbrev=0)
-sed -i "s/^KSU_VERSION_FALLBACK :=.*/KSU_VERSION_FALLBACK := $KSU_VER/; s/^KSU_VERSION_TAG_FALLBACK :=.*/KSU_VERSION_TAG_FALLBACK := $KSU_TAG/" "$KSU_DIR/kernel/Kbuild"
 ```
 
 **5. Set up the build environment and pick the device**
