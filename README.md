@@ -50,6 +50,4 @@ m pixelos -j$(nproc --all)
 - [PixelOS-AOSP](https://github.com/PixelOS-AOSP)
 - [cupid-development](https://github.com/cupid-development)
 - [LineageOS](https://github.com/LineageOS)
-- [Evolution-X](https://github.com/Evolution-X) / [Evolution-X-Devices](https://github.com/Evolution-X-Devices)
 - [TheMuppets](https://github.com/TheMuppets)
-- [KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) & SUSFS
