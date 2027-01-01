@@ -14,11 +14,11 @@ Local manifest for building **PixelOS** (Android 17) for the **Xiaomi 12S Pro (u
 
 ## Usage
 
-Run everything from the root of your PixelOS source, synced from the [PixelOS manifest](https://github.com/PixelOS-AOSP/android_manifest) (branch `seventeen`).
+Run everything from the root of your PixelOS source, synced from the [PixelOS manifest](https://github.com/PixelOS-AOSP/android_manifest) (branch `seventeen-qpr2`).
 
 **1. Init the PixelOS source (skip if already done)**
 ```bash
-repo init -u https://github.com/PixelOS-AOSP/android_manifest.git -b seventeen-qpr2 --git-lfs
+repo init -u [https://github.com/PixelOS-AOSP/android_manifest.git](https://github.com/PixelOS-AOSP/android_manifest.git) -b seventeen-qpr2 --git-lfs
 ```
 
 **2. Clone this repo as your local manifests**
