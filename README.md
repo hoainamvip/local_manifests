@@ -6,7 +6,7 @@ Local manifest for building **PixelOS** (Android 17 QPR2, Kernel 6.6) for the **
 
 `unicorn_6.6.xml` syncs:
 
-- **Kernel 6.6:** kernel (with built-in TIPC & SUSFS v2.4.0), devicetrees, modules, and build (`hoainamvip`, branch `lineage-24.0-6.6`)
+- **Kernel 6.6:** kernel, devicetrees, modules, and build (`hoainamvip`, branch `lineage-24.0-6.6`)
 - **Device / vendor:** `sm8450-common` and `unicorn` (`hoainamvip`, branch `lineage-24.0-6.6`)
 - **Hardware/xiaomi:** (`hoainamvip`, branch `lineage-24.0`)
 - **QCOM CAF 6.6 HALs:** `audio/pal` (`cnb-q2-caf-sm8450-6.6`), `audio/primary-hal` (`lineage-24.0-6.6`), and `display/hal` (`lineage-24.0-caf-sm8450-6.6`) (`hoainamvip`)
