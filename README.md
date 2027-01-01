@@ -24,7 +24,6 @@ repo init -u https://github.com/PixelOS-AOSP/android_manifest.git -b seventeen-q
 
 **2. Clone this repo as your local manifests**
 ```bash
-rm -rf .repo/local_manifests
 git clone -b unicorn-6.6 https://github.com/hoainamvip/local_manifests.git .repo/local_manifests
 ```
 
